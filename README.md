@@ -1,2 +1,2 @@
-# Final-Project-RPS
+# Mendoza_FinalProject.docx
 Final Project
